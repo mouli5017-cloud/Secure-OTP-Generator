@@ -1,0 +1,5 @@
+"""Project dependencies.
+
+This project uses only Python's standard library (tkinter, secrets).
+No third-party packages are required.
+"""
